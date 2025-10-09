@@ -17,31 +17,31 @@ La metodología se divide en dos fases científicas:
 
 **Fase de Calibración (Laboratorio: Yaque del Norte)**
 
-  * [cite\_start]Se construye el modelo de "Caudal Lógico" utilizando datos climáticos nacionales. [cite: 28]
-  * [cite\_start]Se valida y calibra este modelo comparándolo contra los datos reales (aunque fragmentados) disponibles para el Río Yaque del Norte, asegurando que nuestra simulación se comporte de manera similar a la realidad observada. [cite: 28]
+  * [cite\_start]Se construye el modelo de "Caudal Lógico" utilizando datos climáticos nacionales. 
+  * [cite\_start]Se valida y calibra este modelo comparándolo contra los datos reales (aunque fragmentados) disponibles para el Río Yaque del Norte, asegurando que nuestra simulación se comporte de manera similar a la realidad observada. 
 
 **Fase de Aplicación (Descubrimiento: Ozama-Isabela)**
 
-  * [cite\_start]Una vez calibrado, el modelo se utiliza como un "instrumento" para generar la primera serie de tiempo histórica y plausible para la cuenca Ozama-Isabela, de la cual no se encontraron datos de caudal disponibles. [cite: 28]
+  * [cite\_start]Una vez calibrado, el modelo se utiliza como un "instrumento" para generar la primera serie de tiempo histórica y plausible para la cuenca Ozama-Isabela, de la cual no se encontraron datos de caudal disponibles. 
 
 ### Fórmulas del Modelo
 
 El "Caudal Lógico" es el resultado de un balance hídrico modelado en tres pasos:
 
-  * [cite\_start]**Recarga Acumulada (Efecto Esponja):** Modela la inercia de la cuenca. [cite: 28]
+  * [cite\_start]**Recarga Acumulada (Efecto Esponja):** Modela la inercia de la cuenca. 
     `Recarga = Media Móvil de 3 meses de la Precipitación (con 1 mes de rezago)`
-  * [cite\_start]**Estrés Térmico (Efecto Sol):** Modela la pérdida de agua por evapotranspiración. [cite: 28]
+  * [cite\_start]**Estrés Térmico (Efecto Sol):** Modela la pérdida de agua por evapotranspiración. 
     `Estrés = Temperatura Máxima * Constante de Calibración`
-  * [cite\_start]**Caudal Lógico (Balance Final):** [cite: 28]
+  * [cite\_start]**Caudal Lógico (Balance Final):** 
     `Caudal Lógico = Recarga Acumulada - Estrés Térmico`
 
 -----
 
 ## 3\. Fuentes de Datos
 
-  * **Datos Climáticos:** Reanálisis ERA5 (1950-2023), gestionado por el ECMWF. [cite\_start]Proporciona una cobertura completa de variables como precipitación y temperatura para todo el territorio nacional. [cite: 28]
+  * **Datos Climáticos:** Reanálisis ERA5 (1950-2023), gestionado por el ECMWF. [cite\_start]Proporciona una cobertura completa de variables como precipitación y temperatura para todo el territorio nacional. 
   * **Datos Hidrológicos:** Global Runoff Data Centre (GRDC). [cite\_start]Proporciona los datos de caudal reales, aunque incompletos, utilizados para la calibración del modelo. [cite: 28]
-  * [cite\_start]**Datos Geográficos:** Metadatos de las estaciones del GRDC, utilizados para el mapeo y la contextualización de las cuencas. [cite: 28]
+  * [cite\_start]**Datos Geográficos:** Metadatos de las estaciones del GRDC, utilizados para el mapeo y la contextualización de las cuencas. 
 
 
 ## 4\. Cómo Utilizar este Repositorio
@@ -56,8 +56,8 @@ git clone https://github.com/JeremyBourdier/RH-PARGIRH.git
 
 **Datos:**
 
-  * [cite\_start]Los datos crudos se encuentran en la carpeta `/rawdata`. [cite: 28]
-  * [cite\_start]Los datos limpios y unificados generados durante el análisis están en `/cleandata`. [cite: 28]
+  * [cite\_start]Los datos crudos se encuentran en la carpeta `/rawdata`. 
+  * [cite\_start]Los datos limpios y unificados generados durante el análisis están en `/cleandata`.
 
 
 
