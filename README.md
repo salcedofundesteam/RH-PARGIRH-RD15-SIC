@@ -52,7 +52,7 @@ El "Caudal Lógico" es el resultado de un balance hídrico modelado en tres paso
 git clone https://github.com/JeremyBourdier/RH-PARGIRH.git
 ```
 
-**Explorar el Análisis:** El notebook principal (`Jeremy_RD_15_Grupo_3_RH_PARGIHT.ipynb`) contiene todo el proceso de limpieza, análisis exploratorio (EDA), modelado y visualización.
+**Explorar el Análisis:** El notebook principal (`RD_15_Grupo_3_RH_PARGIHT.ipynb`) contiene todo el proceso de limpieza, análisis exploratorio (EDA), modelado y visualización.
 
 **Datos:**
 
